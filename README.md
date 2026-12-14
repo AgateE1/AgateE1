@@ -49,4 +49,4 @@ Tableau · deeper Python for analysis · working with APIs
 
 ## Away from the screen
 
-Knitting and gardening - both mostly an exercise in patience and iteration.
+Knitting and chickens
